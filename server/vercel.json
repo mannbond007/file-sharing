@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "index.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "index.js"
+    }
+  ],
+  "env": {
+    "PORT": "5000",
+    "UPLOAD_DIR": "./uploads",
+    "TEMP_DIR": "./temp",
+    "CHUNK_SIZE_BYTES": "5242880",
+    "PARALLEL_UPLOADS": "3"
+  }
+}
